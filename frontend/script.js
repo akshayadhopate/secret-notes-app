@@ -32,7 +32,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const fetchButton = document.getElementById('fetchButton');
     const feedbackContainer = document.getElementById('feedbackContainer');
 
-    const API_BASE_URL = 'http://localhost:5000/api/notes';
+    // frontend/script.js
+
+// This code now points to the deployed backend when not running locally.
+const API_BASE_URL = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1'
+    ? 'http://localhost:5000/api/notes'
+    : 'https://secret-notes-app.onrender.com'; // <-- PASTE YOUR RENDER URL HERE
 
     // =============================================
     //           CRYPTO HELPER FUNCTIONS
