@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Notes App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Secret-Code-Based Note App</h1>
+        <p>Your note is encrypted in your browser before being saved.</p>
+
+        <div class="form-group">
+            <label for="secretCodeInput">Secret Code (Your Key)</label>
+            <input type="password" id="secretCodeInput" placeholder="Enter your secret code">
+        </div>
+
+        <div class="button-group">
+            <button id="fetchButton">Load Note</button>
+            <button id="saveButton">Save Note</button>
+        </div>
+
+        <textarea id="noteContent" placeholder="Your secret note goes here..."></textarea>
+
+        <div id="feedbackContainer">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
